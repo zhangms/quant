@@ -1,0 +1,25 @@
+# Python venv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Database (large, generated)
+*.db
+
+# Results (generated)
+results/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
